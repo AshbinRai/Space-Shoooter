@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space Shooter - Ultimate Edition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="hud">
+        <div class="hud-item">
+            <span class="hud-label">SCORE:</span>
+            <span id="score" class="hud-value">0</span>
+        </div>
+        <div class="hud-item">
+            <span class="hud-label">LIVES:</span>
+            <span id="lives" class="hud-value">3</span>
+        </div>
+        <div class="hud-item">
+            <span class="hud-label">HEALTH:</span>
+            <div id="healthBar">
+                <div id="healthFill"></div>
+            </div>
+        </div>
+        <div class="hud-item">
+            <span class="hud-label">WAVE:</span>
+            <span id="wave" class="hud-value">1</span>
+        </div>
+    </div>
+    
+    <div id="deathMessage" class="death-message"></div>
+    <div id="waveMessage" class="wave-message"></div>
+    
+    <canvas id="canvas"></canvas>
+    
+    <div id="controls">
+        <p>CONTROLS: WASD to move | CLICK or SPACE to shoot | P to pause</p>
+    </div>
+    
+    <script src="main.js" type="module"></script>
+</body>
+</html>
